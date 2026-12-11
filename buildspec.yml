@@ -3,7 +3,7 @@ version: 0.2
 env:
   variables:
     AWS_DEFAULT_REGION: ap-northeast-2
-    AWS_ACCOUNT_ID: "021934452721"
+    AWS_ACCOUNT_ID: "<aws계정ID>"
     REPOSITORY_NAME: "cicd/myecr"
     CONTAINER_NAME: "myweb"
 
